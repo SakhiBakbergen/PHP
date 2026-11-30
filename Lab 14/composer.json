@@ -1,0 +1,7 @@
+{
+    "name": "student/php-lab14-json-api",
+    "description": "Lab 14: JSON API for courses (variant 1)",
+    "type": "project",
+    "require": { "php": ">=8.2", "ext-pdo_mysql": "*", "ext-mbstring": "*", "ext-curl": "*" },
+    "autoload": { "psr-4": { "App\\": "src/" } }
+}

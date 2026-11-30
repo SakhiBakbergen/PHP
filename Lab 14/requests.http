@@ -1,0 +1,17 @@
+### Для расширения REST Client (humao.rest-client) — ручные запросы
+GET http://127.0.0.1:8000/api/courses
+
+###
+POST http://127.0.0.1:8000/api/courses
+Content-Type: application/json
+
+{ "code": "PHP101", "title": "Программирование на PHP", "credits": 5 }
+
+###
+PATCH http://127.0.0.1:8000/api/courses/1
+Content-Type: application/json
+
+{ "title": "PHP: JSON API" }
+
+###
+DELETE http://127.0.0.1:8000/api/courses/1
